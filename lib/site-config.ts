@@ -120,7 +120,7 @@ export const images = {
   },
   teamRakshit: {
     src: "/images/myprofilepic.png",
-    alt: "Rakshit Agarwal, Founder of Obekai",
+    alt: "Rakshit Agrawal, Founder of Obekai",
     width: 800,
     height: 800,
   },
@@ -268,7 +268,7 @@ export const whyObekai = [
 
 export const founders = [
   {
-    name: "Rakshit Agarwal",
+    name: "Rakshit Agrawal",
     role: "Founder, Software & Automation",
     responsibilities: "Engineering leadership, architecture and delivery",
     bio: "Rakshit leads engineering at Obekai: custom software, web applications and automation. He founded the studio to build products businesses can rely on after launch.",
@@ -279,7 +279,7 @@ export const founders = [
     ],
     image: {
       src: "/images/myprofilepic.png",
-      alt: "Rakshit Agarwal, Founder of Obekai",
+      alt: "Rakshit Agrawal, Founder of Obekai",
       width: 800,
       height: 800,
     },
